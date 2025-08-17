@@ -1,0 +1,7 @@
+{
+  "name": "NutriTrack PWA",
+  "description": "A progressive web application to track daily calorie and macronutrient intake, monitor weight, and manage personal health profiles. It works offline and helps users maintain their diet goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
